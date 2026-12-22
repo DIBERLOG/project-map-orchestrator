@@ -11,3 +11,25 @@ outputs/
 *.key
 .venv/
 node_modules/
+
+# Local Studio databases, sidecars and generated release artifacts
+.intelligence-studio/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db-wal
+*.db-shm
+*.server.lock
+*.audit-worker.lock
+*.studio-apply.lock
+*.studio-create.lock
+*.zip
+*.zip.sha256
+*.sqlite-journal
+*.sqlite3-journal
+*.db-journal
+*.sqlite*.lock

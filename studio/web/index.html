@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/mark.svg">
+  <title>Intelligence Studio</title>
+  <link rel="stylesheet" href="/theme.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell mast">
+      <a class="brand" href="#agents"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" d="M2 9 18 1l16 8-16 8zM2 15l16 8 16-8v6l-16 8-16-8zM2 26l16 8 16-8v3l-16 7-16-7z"/></svg>Intelligence <span>Studio</span></a>
+      <div class="project"><i data-icon="folder"></i><select id="projects" aria-label="Проект"></select><button data-action="folder" class="icon" aria-label="Подключить папку" title="Подключить папку"><i data-icon="plus"></i></button></div>
+    </div>
+    <div class="shell tabs">
+      <nav aria-label="Основные разделы">
+        <a href="#workbench"><i data-icon="folder"></i>Рабочая область</a><a href="#agents"><i data-icon="agents"></i>Агенты</a>
+        <a href="#evolution"><i data-icon="chip"></i>Эволюция</a><a href="#goals"><i data-icon="target"></i>Цели</a>
+        <a href="#playbooks"><i data-icon="clock"></i>Сценарии</a><a href="#memory"><i data-icon="db"></i>Память</a><a href="#graph"><i data-icon="graph"></i>Схемы</a>
+        <a href="#audit"><i data-icon="scan"></i>Аудит</a><a href="#recommendations"><i data-icon="check"></i>Рекомендации</a><a href="#router"><i data-icon="agents"></i>Router</a><a href="#usage"><i data-icon="chart"></i>Статистика</a><a href="#pmap"><i data-icon="graph"></i>PMAP</a><a href="#disclosures"><i data-icon="check"></i>Разрешения</a>
+      </nav>
+      <span class="storage"><i data-icon="db"></i>Локальная память <span id="studio-version" aria-label="Версия Studio"></span></span>
+    </div>
+  </header>
+  <main class="shell">
+    <p id="notice" role="alert" hidden></p>
+    <section id="welcome" hidden><div class="intro"><small>INTELLIGENCE STUDIO</small><h1>Подключи проект</h1><p>Выбери папку с исходниками. Цели и история сохранятся на этом компьютере.</p><button class="primary" data-action="folder">Выбрать проект</button></div></section>
+    <div id="workspace" hidden>
+      <div class="page-head"><div><small id="overline"></small><h1 id="heading"></h1></div><div id="actions"></div></div>
+      <section id="workbench" aria-label="Рабочая область проекта" hidden></section><section id="agents" hidden></section>
+      <section id="evolution" aria-label="Эволюция локальных ролей" hidden></section><section id="goals" hidden></section>
+      <section id="playbooks" aria-label="Локальные сценарии" hidden></section><section id="memory" aria-label="Память и сессии" hidden></section><section id="graph" hidden></section>
+      <section id="audit" hidden></section><section id="recommendations" hidden></section><section id="disclosures" hidden></section><section id="pmap" hidden></section><section id="router" hidden></section><section id="usage" hidden></section>
+    </div>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <form id="dialog-form">
+      <div class="dialog-title"><h2 id="modal-title"></h2><button class="icon" type="button" aria-label="Закрыть" data-action="close"><i data-icon="close"></i></button></div>
+      <div id="fields"></div>
+      <p class="error" id="form-error" role="alert"></p>
+      <div class="dialog-actions"><button type="button" data-action="close">Закрыть</button><button type="submit" class="primary"></button></div>
+    </form>
+  </dialog>
+</body></html>

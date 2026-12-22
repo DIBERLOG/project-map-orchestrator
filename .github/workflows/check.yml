@@ -16,6 +16,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - run: python -m pip install tree-sitter==0.25.2 tree-sitter-javascript==0.25.0 tree-sitter-typescript==0.23.2
       - run: python -m unittest discover -s tests -v
+      - run: node --check studio/web/app.js
       - run: node --check web/app.js
       - run: node --test tests/map-view.test.cjs tests/map-navigation.test.cjs tests/knowledge-request.test.cjs

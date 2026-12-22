@@ -1,8 +1,6 @@
-"""Optional Codex lifecycle hook. No model calls, no network, no transcript scraping."""
+"""Legacy event conversion for offline fixtures. Live capture is disabled."""
 import hashlib
-import json
 from pathlib import Path
-import sys
 import subprocess
 import re
 
@@ -12,7 +10,7 @@ def request_text(prompt):
     if '## My request:' in prompt:
         return prompt.rsplit('## My request:',1)[1].strip()
     return re.sub(r'<in-app-browser-context\b[^>]*>.*?</in-app-browser-context>', '', prompt, flags=re.S).strip()
-from core import Store, now, uid
+from core import now, uid
 
 
 def capture(store, payload):
@@ -112,11 +110,5 @@ def capture(store, payload):
 
 
 if __name__ == '__main__':
-    if hasattr(sys.stdin, 'reconfigure'):
-        sys.stdin.reconfigure(encoding='utf-8')
-        sys.stdout.reconfigure(encoding='utf-8')
-    try:
-        payload = json.loads(sys.stdin.read(200000))
-        print(json.dumps(capture(Store(), payload), ensure_ascii=False))
-    except Exception:
-        print(json.dumps({'systemMessage': 'Project Map не смог записать событие. Продолжайте работу; сохраните важное через MCP.'}, ensure_ascii=False))
+    # Old clients may still have the hook command cached. Never read stdin or open the ledger.
+    print('{}')
