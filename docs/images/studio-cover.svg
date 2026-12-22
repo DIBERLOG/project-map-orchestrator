@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Intelligence Studio</title><desc id="desc">Local-first AI development workspace. Context, agents, review.</desc>
+<defs><linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111824"/><stop offset="1" stop-color="#192B3D"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7999bb" stroke-opacity=".09"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="418" rx="26" fill="url(#panel)" stroke="#384C62" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="416" rx="25" fill="url(#grid)"/>
+<path d="M56 59l24-12 24 12-24 12zM56 69l24 12 24-12v8L80 89 56 77zM56 84l24 12 24-12v8l-24 12-24-12z" fill="#FFA46C"/>
+<text x="120" y="78" fill="#FFA46C" font-family="Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="3">DIBERLOG / PROJECT MAP</text>
+<rect x="1030" y="45" width="114" height="35" rx="17.5" fill="#26394C" stroke="#4F657D"/><circle cx="1051" cy="62.5" r="4" fill="#75D7B5"/><text x="1063" y="68" fill="#E0EAF5" font-family="Arial,sans-serif" font-size="16">v1.0.0</text>
+<text x="56" y="176" fill="#F5F8FC" font-family="Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Intelligence</text>
+<text x="56" y="239" fill="#8DBBFF" font-family="Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Studio.</text>
+<text x="59" y="286" fill="#C5D5E8" font-family="Arial,sans-serif" font-size="21">Local-first AI development workspace</text>
+<path d="M59 316H591" stroke="#41607B"/>
+<text x="59" y="350" fill="#D6E4F4" font-family="Arial,sans-serif" font-size="18" letter-spacing="1">CONTEXT</text><circle cx="165" cy="344" r="3" fill="#FFA46C"/>
+<text x="182" y="350" fill="#D6E4F4" font-family="Arial,sans-serif" font-size="18" letter-spacing="1">AGENTS</text><circle cx="282" cy="344" r="3" fill="#FFA46C"/>
+<text x="299" y="350" fill="#D6E4F4" font-family="Arial,sans-serif" font-size="18" letter-spacing="1">REVIEW</text>
+<g fill="none" stroke-width="2.5"><path d="M707 206H764V130H822" stroke="#8DBBFF"/><path d="M707 206H822" stroke="#8DBBFF"/><path d="M707 206H764V282H822" stroke="#8DBBFF"/><path d="M970 130H1010V206H1034M970 206H1034M970 282H1010V206" stroke="#74D7B7"/></g>
+<rect x="617" y="171" width="90" height="70" rx="14" fill="#24374B" stroke="#8DBBFF"/><text x="662" y="211" fill="#F5F8FC" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold">MCP</text>
+<g fill="#203044" stroke="#536E89"><rect x="822" y="98" width="148" height="64" rx="12"/><rect x="822" y="174" width="148" height="64" rx="12"/><rect x="822" y="250" width="148" height="64" rx="12"/></g>
+<g font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#E5EFFB" text-anchor="middle"><text x="896" y="136">CONTEXT</text><text x="896" y="212">ROUTER</text><text x="896" y="288">MEMORY</text></g>
+<rect x="1034" y="171" width="110" height="70" rx="14" fill="#213D42" stroke="#74D7B7"/><text x="1089" y="212" fill="#75D7B5" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="bold">REVIEW</text>
+<text x="896" y="350" fill="#91ACC8" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">LOCAL ANALYSIS · HUMAN CONTROL</text>
+</svg>
